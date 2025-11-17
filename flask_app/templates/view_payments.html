@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/payments.css') }}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+    <div class="payments-container">
+        <h1>💳 Payment History</h1>
+
+        {% if payments %}
+            <table class="payments-table">
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Amount</th>
+                        <th>Method</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for p in payments %}
+                    <tr>
+                        <td>{{ p.service_name }}</td>
+                        <td>${{ p.amount }}</td>
+                        <td>{{ p.payment_method }}</td>
+                        <td>{{ p.date }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        {% else %}
+            <p class="no-data">No payments made yet.</p>
+        {% endif %}
+
+        <a href="{{ url_for('dashboard') }}" class="btn">⬅ Back to Dashboard</a>
+    </div>
+</body>
+</html>

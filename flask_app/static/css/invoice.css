@@ -1,0 +1,80 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #dbeafe, #f0f9ff);
+    margin: 0;
+    padding: 0;
+    color: #2c3e50;
+}
+
+.invoice-container {
+    max-width: 700px;
+    margin: 80px auto;
+    background-color: white;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.invoice-container h1 {
+    font-size: 30px;
+    color: #1e2a38;
+    text-align: center;
+    margin-bottom: 35px;
+    letter-spacing: 0.5px;
+}
+
+.invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.invoice-table th,
+.invoice-table td {
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 16px;
+}
+
+.invoice-table th {
+    background-color: #1e2a38;
+    color: #ffffff;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.invoice-table td {
+    background-color: #fafafa;
+    border-bottom: 1px solid #e2e2e2;
+}
+
+.action-buttons {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.action-buttons .btn {
+    background-color: #1e90ff;
+    color: white;
+    padding: 14px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 14px rgba(30, 144, 255, 0.2);
+}
+
+.action-buttons .btn:hover {
+    background-color: #0d6efd;
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.3);
+}

@@ -1,0 +1,99 @@
+/* Base Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body & Container */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    color: #2c3e50;
+    padding: 20px;
+}
+
+.services-container {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Headings */
+.welcome-message {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #34495e;
+}
+
+.section-title {
+    font-size: 30px;
+    margin: 20px 0;
+    color: #2c3e50;
+}
+
+/* Services List Layout */
+.services-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* Individual Service Card */
+.service-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    width: 280px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-title {
+    font-size: 20px;
+    color: #1e272e;
+    margin-bottom: 10px;
+}
+
+.service-description {
+    font-size: 15px;
+    color: #57606f;
+    margin-bottom: 12px;
+}
+
+.service-price {
+    font-size: 17px;
+    font-weight: bold;
+    color: #27ae60;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1e90ff;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #005bbb;
+}
+
+.action-buttons {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+
+    <div class="dashboard-container">
+        <!-- Welcome Section -->
+        <div class="welcome-section">
+            <h1 class="headline">🚗 Smart Service, Smooth Drive!</h1>
+            <p class="subheading">Welcome, {{ session['user'] }}! Manage, schedule, and monitor your services efficiently.</p>
+        </div>
+
+        <!-- Role-Based Tiles -->
+        <div class="dashboard-actions">
+
+            {% if session.get('role') == 'customer' %}
+                <a href="{{ url_for('appointments') }}" class="tile"><span class="emoji">📅</span>My Appointments</a>
+                <a href="{{ url_for('services') }}" class="tile"><span class="emoji">🔧</span>Book a Service</a>
+                <a href="{{ url_for('feedback') }}" class="tile"><span class="emoji">⭐</span>Leave Feedback</a>
+                <a href="{{ url_for('service_history') }}" class="tile"><span class="emoji">📜</span>Service History</a>
+                <a href="{{ url_for('view_payments') }}" class="tile"><span class="emoji">💳</span>View Payments</a>
+                <a href="{{ url_for('contact_support') }}" class="tile"><span class="emoji">📞</span>Contact Support</a>
+
+            {% elif session.get('role') == 'mechanic' %}
+                <a href="{{ url_for('appointments') }}" class="tile"><span class="emoji">🔄</span>Update Job Status</a>
+                <a href="{{ url_for('inventory') }}" class="tile"><span class="emoji">📦</span>Check Inventory</a>
+                <a href="{{ url_for('assigned_tasks') }}" class="tile"><span class="emoji">🧰</span>Assigned Tasks</a>
+                <a href="{{ url_for('parts_log') }}" class="tile"><span class="emoji">📋</span>Parts Used Log</a>
+
+            {% else %}
+                <a href="{{ url_for('appointments') }}" class="tile"><span class="emoji">📅</span>All Appointments</a>
+                <a href="{{ url_for('inventory') }}" class="tile"><span class="emoji">📦</span>Manage Spare Parts</a>
+                <a href="{{ url_for('add_part') }}" class="tile"><span class="emoji">➕</span>Add New Part</a>
+                <!-- <a href="#" class="tile"><span class="emoji">📊</span>View Reports</a>
+                <a href="#" class="tile"><span class="emoji">🧑‍🔧</span>Manage Employees</a>
+                <a href="#" class="tile"><span class="emoji">📥</span>Feedback Summary</a>
+                <a href="#" class="tile"><span class="emoji">⚙️</span>System Settings</a> -->
+            {% endif %}
+
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Make Payment</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/make_payment.css') }}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+
+    <div class="payment-container">
+        <h1>Pay for {{ service.name }}</h1>
+        <form method="POST">
+            <label for="date">Payment Date</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="payment_method">Payment Method</label>
+            <select id="payment_method" name="payment_method" required>
+                <option value="">Select Payment Method</option>
+                <option value="debit_card">Debit Card</option>
+                <option value="credit_card">Credit Card</option>
+                <!-- <option value="upi">UPI</option> -->
+                <option value="net_banking">Net Banking</option>
+                <!-- <option value="cash">Cash</option> -->
+            </select>
+
+            <p><strong>Amount: ${{ service.price }}</strong></p>
+            <button type="submit">💳 Make Payment</button>
+        </form>
+
+        <div class="back-link">
+            <a href="{{ url_for('appointments') }}">← Back to Appointments</a>
+        </div>
+    </div>
+</body>
+</html>

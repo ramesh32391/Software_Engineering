@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/book_appointment.css') }}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+
+    <div class="appointment-container">
+        <h1>Book Appointment for {{ service.name }}</h1>
+        
+        <form action="{{ url_for('add_appointment') }}" method="post" class="appointment-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="vehicle" placeholder="Vehicle Model" required>
+            <input type="date" name="date" required>
+            <input type="time" name="time" required>
+            <input type="hidden" name="service_id" value="{{ service._id }}">
+            <button type="submit">Book Now</button>
+        </form>
+
+        <div class="back-link">
+            <a href="{{ url_for('services') }}">← Back to Services</a>
+        </div>
+    </div>
+</body>
+</html>

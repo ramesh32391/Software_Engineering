@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Invoice</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/invoice.css') }}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+
+    <div class="invoice-container">
+        <h1>🧾 Payment Invoice</h1>
+
+        <table class="invoice-table">
+            <tr>
+                <th>👤 Customer</th>
+                <td>{{ payment.user }}</td>
+            </tr>
+            <tr>
+                <th>🔧 Service</th>
+                <td>{{ payment.service_name }}</td>
+            </tr>
+            <tr>
+                <th>💰 Amount Paid</th>
+                <td>₹{{ payment.amount }}</td>
+            </tr>
+            <tr>
+                <th>💳 Payment Method</th>
+                <td>{{ payment.payment_method }}</td>
+            </tr>
+            <tr>
+                <th>📅 Date</th>
+                <td>{{ payment.date }}</td>
+            </tr>
+        </table>
+
+        <div class="action-buttons">
+            <a href="{{ url_for('download_invoice_pdf', payment_id=payment._id) }}" class="btn">⬇️ Download PDF</a>
+            <a href="{{ url_for('dashboard') }}" class="btn">⬅ Back to Dashboard</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!-- templates/customer_login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Customer Login | Workshop Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-box">
+            <div class="branding">
+                <h1>🔧 Customer Login</h1>
+                <p>Book services, track appointments, and manage feedback.</p>
+            </div>
+
+            <form action="{{ url_for('customer_login') }}" method="POST">
+                <h2>Login</h2>
+
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="email" name="email" required>
+                </div>
+
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" name="password" required>
+                </div>
+
+                <div class="forget">
+                    <a href="{{ url_for('forgot_password') }}">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn">Login</button>
+
+                <div class="register">
+                    <p>Don't have an account? <a href="/register">Register</a></p>
+                </div>
+            </form>
+
+            <!-- 🔁 New Button Redirecting to login.html -->
+            <div class="back-to-main">
+                <a href="{{ url_for('login') }}" class="back-btn">🔙 Back to Main Login</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

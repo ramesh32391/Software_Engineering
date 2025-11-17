@@ -1,0 +1,98 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login | Automobile Workshop Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-box">
+            <div class="branding">
+                <h1>🔧 Automobile Workshop Management</h1>
+                <p>Smart Service. Smooth Drive. Hassle-Free Repairs.</p>
+            </div>
+
+            <form action="{{ url_for('login') }}" method="POST">
+                <h2>Login</h2>
+
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="email" name="email" required>
+                </div>
+
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" name="password" required>
+                </div>
+
+                <div class="forget">
+                    <a href="{{ url_for('forgot_password') }}">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn">Login</button>
+
+                <div class="register">
+                    <p>Don't have an account? <a href="/register">Register</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+ -->
+
+
+ <!-- <!DOCTYPE html>
+ <html lang="en">
+ <head>
+     <title>Select Login | Automobile Workshop</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+ </head>
+ <body>
+
+        <h1>🔧 Login to Workshop Management</h1>
+ 
+        <div class="login-options">
+            <a href="{{ url_for('customer_login') }}">🚗 Customer Login</a>
+            <a href="{{ url_for('employee_login') }}">👨‍🔧 Employee Login</a>
+        </div>
+    
+        <div class="register-btn">
+            <a href="{{ url_for('register') }}">📝 Register New Account</a>
+        </div>
+
+
+ </body>
+ </html> -->
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Select Login | Automobile Workshop</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <div class="branding">
+                <h1>🔧 Login to Workshop Management</h1>
+                <p>Select your login role to proceed</p>
+            </div>
+
+            <div class="login-options">
+                <a href="{{ url_for('customer_login') }}">🚗 Customer Login</a>
+                <a href="{{ url_for('employee_login') }}">👨‍🔧 Employee Login</a>
+            </div>
+
+            <div class="register-btn">
+                <a href="{{ url_for('register') }}">📝 Register New Account</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+ 

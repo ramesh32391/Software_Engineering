@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Spare Part</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/appointments.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/add_part.css') }}">
+
+</head>
+<body>
+    {% include 'navbar.html' %}
+    <h1>Add New Spare Part</h1>
+
+    <form action="{{ url_for('add_part') }}" method="POST" class="form-container">
+        <input type="text" name="part_name" placeholder="Part Name" required>
+        <input type="number" name="quantity" placeholder="Quantity" required>
+        <input type="number" step="0.01" name="price" placeholder="Price (₹)" required>
+        <button type="submit" class="btn">Add Part</button>
+    </form>
+
+    <a href="{{ url_for('inventory') }}" class="btn">Back to Inventory</a>
+</body>
+</html>

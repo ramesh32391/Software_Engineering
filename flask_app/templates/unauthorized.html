@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unauthorized Access</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/unauthorized.css') }}">
+</head>
+<body>
+    <!-- {% include 'navbar.html' %} -->
+
+    <div class="unauthorized-container">
+        <div class="unauthorized-box">
+            <h1>🚫 Access Denied</h1>
+            <p>We're sorry, but customers do not have access to the inventory section.</p>
+            <p>If you believe this is a mistake, please contact the workshop administrator.</p>
+            <a href="{{ url_for('dashboard') }}" class="btn">Return to Dashboard</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment Successful</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/payment_success.css') }}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+
+    <div class="success-container">
+        <div class="message-box">
+            <h1>✅ Payment Successful!</h1>
+            <p>Thank you for your payment.</p>
+            <div class="summary">
+                <p><strong>Service:</strong> {{ service.name }}</p>
+                <p><strong>Amount Paid:</strong> ${{ amount }}</p>
+            </div>
+
+            <a href="{{ url_for('dashboard') }}" class="btn">⬅ Back to Dashboard</a>
+        </div>
+    </div>
+</body>
+</html>

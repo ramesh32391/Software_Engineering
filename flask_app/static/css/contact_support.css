@@ -1,0 +1,57 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #3e39d4, #1e1b8e);
+    margin: 0;
+    padding: 0;
+    color: #fff;
+}
+
+.support-container {
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 40px 30px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(8px);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.support-container h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #ffd700;
+}
+
+.support-container p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #e0e0e0;
+}
+
+.support-info {
+    margin: 20px 0;
+    font-size: 1rem;
+}
+
+.support-info p {
+    margin: 10px 0;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    background-color: #ffd700;
+    color: #000;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.back-link:hover {
+    background-color: #fff599;
+}

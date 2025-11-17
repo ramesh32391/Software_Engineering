@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Already Registered</title>
+    <meta http-equiv="refresh" content="5;url={{ url_for('login_select') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #3e39d4, #1e1b8e);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .message-box {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            color: #ffd700;
+        }
+
+        p {
+            font-size: 1rem;
+            margin-top: 15px;
+        }
+
+        a {
+            color: #ffd700;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="message-box">
+        <h1>🚫 Account Already Exists</h1>
+        <p>You already have an account. Please <a href="{{ url_for('login_select') }}">login here</a>.</p>
+        <p>You will be redirected in a few seconds...</p>
+    </div>
+</body>
+</html>

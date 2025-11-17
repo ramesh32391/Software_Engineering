@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Service History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/service_history.css') }}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+    <div class="page-container">
+        <h1>📜 Service History</h1>
+
+        {% if completed_appointments %}
+        <table class="history-table">
+            <thead>
+                <tr>
+                    <th>Service</th>
+                    <th>Vehicle</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for a in completed_appointments %}
+                <tr>
+                    <td>{{ a.service_name }}</td>
+                    <td>{{ a.vehicle }}</td>
+                    <td>{{ a.date }}</td>
+                    <td>{{ a.time }}</td>
+                    <td>{{ a.status }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% else %}
+            <p>You have no completed services yet.</p>
+        {% endif %}
+    </div>
+    <div class="action-buttons">
+        <a href="{{ url_for('dashboard') }}" class="btn dashboard-btn">Back to Dashboard</a>
+    </div>
+</body>
+</html>

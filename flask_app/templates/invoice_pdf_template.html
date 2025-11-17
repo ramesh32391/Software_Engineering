@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: Arial, sans-serif; font-size: 14px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 10px; border: 1px solid #ccc; text-align: left; }
+        th { background-color: #eee; }
+        h1 { text-align: center; }
+    </style>
+</head>
+<body>
+    <h1>Invoice</h1>
+    <table>
+        <tr><th>Customer</th><td>{{ payment.user }}</td></tr>
+        <tr><th>Service</th><td>{{ payment.service_name }}</td></tr>
+        <tr><th>Amount Paid</th><td>₹{{ payment.amount }}</td></tr>
+        <tr><th>Payment Method</th><td>{{ payment.payment_method }}</td></tr>
+        <tr><th>Date</th><td>{{ payment.date }}</td></tr>
+    </table>
+</body>
+</html>
